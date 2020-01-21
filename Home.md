@@ -1,3 +1,13 @@
+**Working with a binary in shell**
+
+1. How to see the currently loaded shared objects in Linux?
+   
+   <pre><code>lsof -p pid</code></pre>
+
+2. Print all symbols from a binary file
+   
+   <pre><code>nm -a lib_name</code></pre>
+
 **VIM commands**
 
 1. Search and replace (by a pattern)
@@ -17,11 +27,3 @@
     Show spaces before a tab:
     / \+\ze\t
     </code></pre>
-
-3. How to see the currently loaded shared objects in Linux?
-   
-   <pre><code>lsof -p pid</code></pre>
-
-4. Print all symbols from a binary file
-   
-   <pre><code>nm -a lib_name</code></pre>
