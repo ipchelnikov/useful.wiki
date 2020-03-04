@@ -20,7 +20,7 @@
    nm -a lib_name
    ```
 
-# GNU Tools
+# Tools
 
 **screen** - Screen or GNU Screen is a terminal multiplexer. In other words, it means that you can start a screen session and then open any number of windows (virtual terminals) inside that session. Processes running in Screen will continue to run when their window is not visible even if you get disconnected.
 
