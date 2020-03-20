@@ -9,6 +9,11 @@ repo --trace sync --network-only --jobs=4 --current-branch --no-tags
 repo --trace sync --detach --local-only --jobs=4 --current-branch --no-tags
 ```
 
+# Create a manifest file out of the current source tree
+```
+repo manifest -r -o my-manifest.xml
+```
+
 ## Build commands
 
 Specifying what to build from the source tom directory
