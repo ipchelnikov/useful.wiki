@@ -3,6 +3,8 @@
 **Remove branches**
 ```bash
 git branch -D <name> #Force delete local branch
+git branch -D `git branch | grep <name>` #Remove local branches using a pattern
+
 git push <remote_name> :<branch_name> #Delete remote
 ```
 
